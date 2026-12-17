@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Physics on 0ffy</title>
+    <link>https://0ffy.github.io/tags/physics/</link>
+    <description>Recent content in Physics on 0ffy</description>
+    <image>
+      <title>0ffy</title>
+      <url>https://0ffy.github.io/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</url>
+      <link>https://0ffy.github.io/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 11 Mar 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://0ffy.github.io/tags/physics/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>physics reference 大学物理参考</title>
+      <link>https://0ffy.github.io/posts/2503-physics/</link>
+      <pubDate>Tue, 11 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>https://0ffy.github.io/posts/2503-physics/</guid>
+      <description>&lt;h2 id=&#34;mechanics&#34;&gt;Mechanics&lt;/h2&gt;
+&lt;h3 id=&#34;newtons-laws&#34;&gt;Newton&amp;rsquo;s laws&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;(Inertia): an object will remain at rest or in uniform motion in a straight line unless acted upon by an external force.&lt;/li&gt;
+&lt;li&gt;($F=ma$) acceleration is caused by force.&lt;/li&gt;
+&lt;li&gt;(Reaction) for every action, there is an equal and opposite reaction.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;energies&#34;&gt;Energies&lt;/h3&gt;
+&lt;p&gt;Work is defined as the dot product of force and displacement: $W = \vec{F}\cdot\vec{s}$. For a constant force acting in the direction of a straight line, $W=Fs$. For varying forces $F=F(x)$ on a straight line, work is the integral of $F$ w.r.t. $x$:
+$$
+W = \int_{x_1}^{x_2}F(x)dx
+$$
+The SI unit of work is joule (J), $1 J = 1 N\cdot m$. From
+$$
+a=\frac{dv}{dt}=\frac{dv}{dx}\frac{dx}{dt}=v\cdot\frac{dv}{dx},
+$$
+the kinetic energy is defined as
+$$
+K = \int Fdx = \int madx = m\int v\frac{dv}{dx}dx = m\int vdv = \frac{1}{2}mv^2
+$$
+and the work-energy theorem is
+$$
+W_{\text{tot}} = K_2 - K_1 = \Delta K.
+$$&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
