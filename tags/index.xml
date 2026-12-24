@@ -14,10 +14,17 @@
     <lastBuildDate>Wed, 02 Dec 2026 22:35:12 +0800</lastBuildDate>
     <atom:link href="https://0ffy.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Tag</title>
-      <link>https://0ffy.github.io/tags/tag/</link>
+      <title>Entropy</title>
+      <link>https://0ffy.github.io/tags/entropy/</link>
       <pubDate>Wed, 02 Dec 2026 22:35:12 +0800</pubDate>
-      <guid>https://0ffy.github.io/tags/tag/</guid>
+      <guid>https://0ffy.github.io/tags/entropy/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Info</title>
+      <link>https://0ffy.github.io/tags/info/</link>
+      <pubDate>Wed, 02 Dec 2026 22:35:12 +0800</pubDate>
+      <guid>https://0ffy.github.io/tags/info/</guid>
       <description></description>
     </item>
     <item>
@@ -56,10 +63,10 @@
       <description></description>
     </item>
     <item>
-      <title>Option</title>
-      <link>https://0ffy.github.io/tags/option/</link>
+      <title>Options</title>
+      <link>https://0ffy.github.io/tags/options/</link>
       <pubDate>Tue, 26 Nov 2024 00:00:00 +0000</pubDate>
-      <guid>https://0ffy.github.io/tags/option/</guid>
+      <guid>https://0ffy.github.io/tags/options/</guid>
       <description></description>
     </item>
     <item>

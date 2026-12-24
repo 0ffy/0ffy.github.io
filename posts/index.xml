@@ -32,14 +32,14 @@ $$&lt;/p&gt;
       <guid>https://0ffy.github.io/posts/2611-audio-video/</guid>
       <description>&lt;h2 id=&#34;formatting&#34;&gt;formatting&lt;/h2&gt;
 &lt;figure class=&#34;align-center &#34;&gt;
-    &lt;img loading=&#34;lazy&#34; src=&#34;https://0ffy.github.io/imgs/multimedia/wav.png#center&#34; height=&#34;300&#34;/&gt; 
+    &lt;img loading=&#34;lazy&#34; src=&#34;https://0ffy.github.io/imgs/mmedia/wav.png#center&#34; height=&#34;300&#34;/&gt; 
 &lt;/figure&gt;
 
 &lt;h3 id=&#34;wav&#34;&gt;.wav&lt;/h3&gt;
 &lt;p&gt;&lt;code&gt;.wav&lt;/code&gt; is a container format based on Microsoft/IBM’s Resource Interchange File Format (RIFF). It is primarily used to store uncompressed Pulse-Code Modulation (PCM) audios, offering the highest audio quality at the cost of large file sizes. Structurally, a &lt;code&gt;.wav&lt;/code&gt; file is organized as a sequence of chunks. Each chunk consists of a header identifying its type, a field specifying the size of its contents, and the corresponding data payload.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>physics reference 大学物理参考</title>
+      <title>university physics 大学物理参考</title>
       <link>https://0ffy.github.io/posts/2503-physics/</link>
       <pubDate>Tue, 11 Mar 2025 00:00:00 +0000</pubDate>
       <guid>https://0ffy.github.io/posts/2503-physics/</guid>

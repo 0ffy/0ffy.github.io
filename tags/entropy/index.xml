@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Entropy on 0ffy</title>
+    <link>https://0ffy.github.io/tags/entropy/</link>
+    <description>Recent content in Entropy on 0ffy</description>
+    <image>
+      <title>0ffy</title>
+      <url>https://0ffy.github.io/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</url>
+      <link>https://0ffy.github.io/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 02 Dec 2026 22:35:12 +0800</lastBuildDate>
+    <atom:link href="https://0ffy.github.io/tags/entropy/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>information theory 信息论</title>
+      <link>https://0ffy.github.io/posts/2612-info-theory/</link>
+      <pubDate>Wed, 02 Dec 2026 22:35:12 +0800</pubDate>
+      <guid>https://0ffy.github.io/posts/2612-info-theory/</guid>
+      <description>&lt;h2 id=&#34;entropy&#34;&gt;entropy&lt;/h2&gt;
+&lt;p&gt;In information theory, information &amp;ndash; such as letters being sent or received &amp;ndash; is modeled as a &lt;em&gt;discrete random variable&lt;/em&gt; $X$. Flow of information is thus modeled as stochastic processes. We are interested in how much bits are sufficient for encoding all possible values of $X$. The most important measurement is the &lt;strong&gt;entropy&lt;/strong&gt;, defined as&lt;/p&gt;
+&lt;p&gt;$$
+H(X) = \mathbb{E}-\log p(x) = -\sum_{x} p(x) \log p(x) \geq 0.
+$$&lt;/p&gt;
+&lt;p&gt;we take 2 as the base so that the unit of $H$ is bit. This definition stems from its presence in optimal data compression and channel capacity, which will be discussed later. Note if $X$ is uniform, $H(X)=\log n$ is maximal, while $H(X)=0$ if $X$ is constant.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
